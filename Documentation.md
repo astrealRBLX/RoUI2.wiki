@@ -29,3 +29,10 @@ Animation:Play();
 AnimationController:Play(string AnimationName);
 ```
 Animations can infinitely be played.
+
+## Waiting for an animation to complete
+Similar to Roblox Events, animations have a `:Wait()` method that can be called to wait until it has been completed.
+```lua
+Animation:Play();
+Animation:Wait(); -- Will yield until the animation has completed
+```
